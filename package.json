@@ -1,0 +1,21 @@
+{
+  "name": "tool-github-contribution-evaluation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dot-et/Tool-Github-Contribution-Evaluation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dot-et/Tool-Github-Contribution-Evaluation/issues"
+  },
+  "homepage": "https://github.com/Dot-et/Tool-Github-Contribution-Evaluation#readme"
+}

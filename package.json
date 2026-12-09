@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
   },
   "repository": {
     "type": "git",
@@ -17,5 +18,11 @@
   "bugs": {
     "url": "https://github.com/Dot-et/Tool-Github-Contribution-Evaluation/issues"
   },
-  "homepage": "https://github.com/Dot-et/Tool-Github-Contribution-Evaluation#readme"
+  "homepage": "https://github.com/Dot-et/Tool-Github-Contribution-Evaluation#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "mysql2": "^3.26.4"
+  }
 }
